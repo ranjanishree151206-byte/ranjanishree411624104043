@@ -1,0 +1,113 @@
+p{
+    font-size:xx-large;
+    font-weight: bold;
+}
+h1{
+    padding: 20px;
+    border : 20px solid black;
+    margin: 20px;
+}
+img{
+    height: 500px;
+    width: 500px;
+    border-radius: 500px;
+}
+video{
+    height: auto;
+    width: 100%;
+
+}
+
+#p2{
+    font weight: 600;
+    font-style; italic;
+}
+
+nav{
+    display: flex;
+    flex-direction:column;
+}
+ol{
+    list-style-type:lower-roman;
+}
+ul{
+    list-style-type: square;
+}
+table,td,th{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th{
+    background-color: aliceblue;
+}
+button{
+    background-color: beige;
+}
+button:hover{
+    background-color: blue;
+}
+h1:hover{
+    color: brown;
+}
+
+form{
+    height: 250px;
+    width: 25%;
+    background-color: blueviolet;
+}
+
+.grid{
+    display: grid;
+    width: 100%;
+    grid-template-columns: 33% 33% 33%;
+}
+#one{
+    grid-row: 1/2;
+    background-color:aqua;
+}
+#two{
+    grid-row: 1/2;
+     background-color:brown;
+}
+#three{
+    grid-row: 1/2;
+     background-color:red;
+}
+#four{
+    grid-row: 2/3;
+     background-color:yellow;
+}
+#five{
+    grid-row: 2/3;
+     background-color:green;
+}
+#six{
+    grid-row: 2/3;
+     background-color:gray;
+}
+.festivals{
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+img{
+    height: auto;
+    width: 100%;
+    background-color:grey;
+    padding: 100px;
+}
+@media(max-width: 1024px){
+    nav{
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+       
+    }
+}
+nav {
+    display: flex;
+    flex-direction: row;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
